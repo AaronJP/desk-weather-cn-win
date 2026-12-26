@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>天气</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="card"></div>
+  <div id="settings" class="hidden"></div>
+  <div id="about-modal" class="hidden">
+    <div class="about-dialog">
+      <div class="about-dialog-head">
+        <span>关于 DeskWeatherCN</span>
+        <button id="b-about-close" title="关闭">×</button>
+      </div>
+      <div class="about-dialog-body">
+        <div class="about-row"><b>软件</b><span>DeskWeatherCN v1.2.1（Windows 桌面天气挂件）</span></div>
+        <div class="about-row"><b>开发者</b><span>AaronJP</span></div>
+        <div class="about-row"><b>项目主页</b><a class="ext" data-url="https://github.com/AaronJP/desk-weather-cn">github.com/AaronJP/desk-weather-cn</a></div>
+        <div class="about-row"><b>改编自</b><a class="ext" data-url="https://github.com/yfl25565/desk-widgets/tree/main/cinnamon/weather">yfl25565/desk-widgets · cinnamon/weather</a></div>
+        <div class="about-row"><b>原作者</b><span>yfl25565（Linux Cinnamon 版）</span></div>
+        <div class="about-row"><b>开源授权</b><span>MIT License</span></div>
+        <div class="about-row"><b>操作提示</b><span>双击卡片展开 24 小时曲线与日月资料，拖动卡片可移动位置，右键卡片打开设置</span></div>
+        <div class="about-note">核心天气与天文算法复用自上游项目，Windows 端基于 Tauri + WebView2 实现。点击上方链接可在浏览器中打开。</div>
+      </div>
+      <div class="about-dialog-foot"><button id="b-about-ok">关闭</button></div>
+    </div>
+  </div>
+
+  <script src="compat.js"></script>
+  <script src="bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

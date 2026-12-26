@@ -1,0 +1,23 @@
+# Node 依赖
+node_modules/
+
+# Tauri / Rust 构建产物与生成文件
+src-tauri/target/
+src-tauri/gen/
+
+# 安装包与二进制产物
+*.exe
+*.msi
+*.appx
+*.dmg
+*.deb
+*.rpm
+
+# 本地工作区、快照与诊断文件
+.workbuddy/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
